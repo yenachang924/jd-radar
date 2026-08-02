@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# JD Radar — 개발자 인재상 대시보드
 
-## Getting Started
+토스·당근 Backend/Server 채용공고를 수집해 역량 키워드를 정규화하고, 6개 역량 축으로
+집계해 보여주는 개인 학습용 대시보드. 아마존 Working Backward 방식 취업 준비의
+1단계(JD 역설계)를 자동화한다.
 
-First, run the development server:
+## 문제 정의
+
+채용 준비의 출발점은 "회사가 실제로 무엇을 요구하는가"인데, 공고를 하나씩 읽으며
+요건을 손으로 정리하는 방식은 (1) 시간이 오래 걸리고 (2) 표현이 제각각이라
+회사 간 비교가 어렵고 (3) 내 준비 상태와 연결되지 않는다.
+
+## 가설
+
+1. 백엔드 공고의 자격요건·우대사항은 소수의 역량 축으로 수렴한다 —
+   **동시성·트래픽 / 데이터 정합성 / DB 모델링 / 테스트·CI / 운영·관측 / 협업·기록**.
+2. 축별 등장 빈도는 학습·증거 만들기의 우선순위를 알려준다.
+3. 각 축에 "내 프로젝트 증거"(ADR, 지표, 코드)를 매핑하면 갭이 명확해진다.
+
+## KPI (2026-08-02 기준 실측)
+
+| KPI | 목표 | 실측 |
+|---|---|---|
+| 수집 공고 수 | 30건 이상 | **46건** (토스 38 + 당근 8) |
+| 키워드 정규화 커버리지* | 80% 이상 | **94.1%** (자격요건 bullet 239/254) |
+| 섹션 파싱 실패율 | 10% 미만 | **0%** |
+
+\* 자격요건 bullet 중 정규화 사전의 키워드가 1개 이상 매칭된 비율. `npm run analyze`가
+매 실행마다 리포트와 미매칭 bullet 목록(사전 보강 대상)을 출력한다.
+
+## 데이터 수집 방식
+
+HTML 크롤링이 아니라 **각 사 커리어 페이지가 직접 사용하는 공개 JSON API**를 호출한다
+(둘 다 Greenhouse 포맷이라 파서 하나로 처리).
+
+- 토스: `api-public.toss.im/api/v3/ipd-eggnog/career/jobs` (+ `/jobs/{id}`)
+- 당근: `boards-api.greenhouse.io/v1/boards/daangn/jobs` (+ `/jobs/{id}?content=true`)
+- robots.txt 확인 완료, 요청 간격 1초, UA에 용도·연락처 명시
+- API가 없거나 차단된 회사는 웹앱의 **수동 추가**(`/add`) 페이지에 공고 텍스트를
+  붙여넣어 같은 파이프라인으로 분석
+
+일부 토스 공고는 JD가 `content`(HTML)가 아니라 메타데이터 필드에 마크다운으로
+들어있어, 두 형식 모두 파싱한다.
+
+## 사용법
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run collect   # 공고 재수집 → data/jobs.json
+npm run analyze   # 키워드 추출·집계 → data/analysis.json + 커버리지 리포트
+npm run dev       # 대시보드 (localhost:3000)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 화면
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| 경로 | 내용 |
+|---|---|
+| `/` | 역량 축별 빈도 차트 + 기술 스택 Top 10 + KPI 타일 |
+| `/matrix` | 회사 × 역량 축 히트맵 (회사별 요구 비율) |
+| `/jobs` | 공고 카드 목록 — 축 태그·키워드 칩 요약 + 원문 링크 |
+| `/gap` | 내 갭 체크리스트 — 축별 증거 링크·상태 (localStorage, JSON 내보내기/가져오기) |
+| `/add` | 공고 텍스트 수동 추가 폼 |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 저작권·이용 주의
 
-## Learn More
+- 대시보드에는 공고 전문을 게재하지 않는다 — 정규화된 키워드 요약과 원문 링크만 표시.
+- `data/jobs.json`의 bullet 원문은 키워드 사전 튜닝을 위한 개인 학습용 보관이며
+  재배포 목적이 아니다.
 
-To learn more about Next.js, take a look at the following resources:
+## 구조와 확장 포인트
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/lib/keywords.ts` — 정규화 사전. 커버리지를 올리려면 여기에 패턴 추가.
+- `src/lib/parse.ts` — Greenhouse HTML/마크다운/평문 섹션 파서.
+- `scripts/collect.ts` — 수집(회사 추가 시 collector 함수 하나 추가).
+- 후속 후보: cron 재수집, 수집 이력 스냅샷 비교(요구 역량 트렌드), LLM 기반
+  키워드 추출(사전 방식 한계 보완), 회사 추가.

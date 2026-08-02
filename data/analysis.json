@@ -1,0 +1,5308 @@
+{
+  "generatedAt": "2026-08-02T11:04:38.319Z",
+  "totalJobs": 46,
+  "coverage": 0.9409448818897638,
+  "unparsedRatio": 0,
+  "axisCounts": {
+    "동시성·트래픽": 42,
+    "데이터 정합성": 33,
+    "DB 모델링": 14,
+    "테스트·CI": 39,
+    "운영·관측": 43,
+    "협업·기록": 46
+  },
+  "companyAxisMatrix": {
+    "토스": {
+      "동시성·트래픽": 35,
+      "데이터 정합성": 30,
+      "DB 모델링": 11,
+      "테스트·CI": 32,
+      "운영·관측": 35,
+      "협업·기록": 38
+    },
+    "당근": {
+      "동시성·트래픽": 7,
+      "데이터 정합성": 3,
+      "DB 모델링": 3,
+      "테스트·CI": 7,
+      "운영·관측": 8,
+      "협업·기록": 8
+    }
+  },
+  "companyJobCounts": {
+    "토스": 38,
+    "당근": 8
+  },
+  "keywordCounts": [
+    {
+      "keyword": "주도성·문제 해결",
+      "axis": "협업·기록",
+      "count": 43
+    },
+    {
+      "keyword": "아키텍처 설계",
+      "axis": "테스트·CI",
+      "count": 38
+    },
+    {
+      "keyword": "대용량 트래픽",
+      "axis": "동시성·트래픽",
+      "count": 36
+    },
+    {
+      "keyword": "장애 대응·안정성",
+      "axis": "운영·관측",
+      "count": 36
+    },
+    {
+      "keyword": "협업·커뮤니케이션",
+      "axis": "협업·기록",
+      "count": 31
+    },
+    {
+      "keyword": "성장·학습 태도",
+      "axis": null,
+      "count": 31
+    },
+    {
+      "keyword": "금융·결제 도메인",
+      "axis": "데이터 정합성",
+      "count": 29
+    },
+    {
+      "keyword": "데이터 기반 개선",
+      "axis": "협업·기록",
+      "count": 25
+    },
+    {
+      "keyword": "인프라 운영",
+      "axis": "운영·관측",
+      "count": 22
+    },
+    {
+      "keyword": "모니터링·관측성",
+      "axis": "운영·관측",
+      "count": 22
+    },
+    {
+      "keyword": "자동화·내부도구",
+      "axis": "운영·관측",
+      "count": 20
+    },
+    {
+      "keyword": "분산 시스템",
+      "axis": "동시성·트래픽",
+      "count": 18
+    },
+    {
+      "keyword": "Kotlin/Spring",
+      "axis": null,
+      "count": 18
+    },
+    {
+      "keyword": "네트워크·저수준",
+      "axis": null,
+      "count": 15
+    },
+    {
+      "keyword": "개발 경력 요건",
+      "axis": null,
+      "count": 15
+    },
+    {
+      "keyword": "Java",
+      "axis": null,
+      "count": 15
+    },
+    {
+      "keyword": "테스트 작성",
+      "axis": "테스트·CI",
+      "count": 13
+    },
+    {
+      "keyword": "Kubernetes/Docker",
+      "axis": null,
+      "count": 12
+    },
+    {
+      "keyword": "AI/ML 활용",
+      "axis": null,
+      "count": 12
+    },
+    {
+      "keyword": "문서화·기록",
+      "axis": "협업·기록",
+      "count": 12
+    },
+    {
+      "keyword": "대규모 데이터 처리",
+      "axis": "DB 모델링",
+      "count": 11
+    },
+    {
+      "keyword": "성능 최적화",
+      "axis": "동시성·트래픽",
+      "count": 11
+    },
+    {
+      "keyword": "RDB(MySQL/PostgreSQL)",
+      "axis": null,
+      "count": 11
+    },
+    {
+      "keyword": "Redis",
+      "axis": null,
+      "count": 11
+    },
+    {
+      "keyword": "Kafka/메시지브로커",
+      "axis": null,
+      "count": 11
+    },
+    {
+      "keyword": "보안·규제",
+      "axis": null,
+      "count": 10
+    },
+    {
+      "keyword": "코드 품질·리팩토링",
+      "axis": "테스트·CI",
+      "count": 10
+    },
+    {
+      "keyword": "Frontend(React 등)",
+      "axis": null,
+      "count": 9
+    },
+    {
+      "keyword": "gRPC/API 설계",
+      "axis": null,
+      "count": 9
+    },
+    {
+      "keyword": "AWS/클라우드",
+      "axis": null,
+      "count": 8
+    },
+    {
+      "keyword": "Go",
+      "axis": null,
+      "count": 8
+    },
+    {
+      "keyword": "동시성 제어",
+      "axis": "데이터 정합성",
+      "count": 8
+    },
+    {
+      "keyword": "Node.js/TypeScript",
+      "axis": null,
+      "count": 6
+    },
+    {
+      "keyword": "코드 리뷰",
+      "axis": "협업·기록",
+      "count": 5
+    },
+    {
+      "keyword": "트랜잭션·정합성",
+      "axis": "데이터 정합성",
+      "count": 5
+    },
+    {
+      "keyword": "캐싱 전략",
+      "axis": "동시성·트래픽",
+      "count": 4
+    },
+    {
+      "keyword": "비동기·메시징",
+      "axis": "동시성·트래픽",
+      "count": 4
+    },
+    {
+      "keyword": "CI/CD·배포 자동화",
+      "axis": "테스트·CI",
+      "count": 3
+    },
+    {
+      "keyword": "RDB 설계·모델링",
+      "axis": "DB 모델링",
+      "count": 3
+    },
+    {
+      "keyword": "Python",
+      "axis": null,
+      "count": 3
+    },
+    {
+      "keyword": "쿼리·인덱스 최적화",
+      "axis": "DB 모델링",
+      "count": 2
+    },
+    {
+      "keyword": "NoSQL(MongoDB 등)",
+      "axis": null,
+      "count": 2
+    }
+  ],
+  "perJob": [
+    {
+      "jobId": "toss-7780937003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "캐싱 전략",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "CI/CD·배포 자동화",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4071151003",
+      "keywords": [
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "운영·관측",
+        "동시성·트래픽",
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-4076142003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "운영·관측",
+        "동시성·트래픽",
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-7528489003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "CI/CD·배포 자동화",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "운영·관측",
+        "협업·기록",
+        "DB 모델링",
+        "테스트·CI",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-7757550003",
+      "keywords": [
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "운영·관측",
+        "동시성·트래픽",
+        "테스트·CI",
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-6600650003",
+      "keywords": [
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB 설계·모델링",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Python",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "DB 모델링",
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-6620395003",
+      "keywords": [
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "협업·기록",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-6679884003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "운영·관측",
+        "동시성·트래픽",
+        "DB 모델링",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "toss-7799519003",
+      "keywords": [
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 리뷰",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "RDB 설계·모델링",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "DB 모델링",
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-7734083003",
+      "keywords": [
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "코드 리뷰",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "운영·관측",
+        "협업·기록",
+        "테스트·CI",
+        "데이터 정합성",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-7571171003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "테스트·CI",
+        "운영·관측",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-6225833003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4076131003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "쿼리·인덱스 최적화",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "테스트·CI",
+        "운영·관측",
+        "협업·기록",
+        "동시성·트래픽",
+        "DB 모델링"
+      ]
+    },
+    {
+      "jobId": "toss-7565799003",
+      "keywords": [
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "트랜잭션·정합성",
+          "axis": "데이터 정합성",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "데이터 정합성",
+        "운영·관측",
+        "협업·기록",
+        "DB 모델링"
+      ]
+    },
+    {
+      "jobId": "toss-7695933003",
+      "keywords": [
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "트랜잭션·정합성",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB 설계·모델링",
+          "axis": "DB 모델링",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "DB 모델링",
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-5939812003",
+      "keywords": [
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "트랜잭션·정합성",
+          "axis": "데이터 정합성",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "데이터 정합성",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-6288478003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "테스트·CI",
+        "데이터 정합성",
+        "운영·관측",
+        "동시성·트래픽",
+        "DB 모델링"
+      ]
+    },
+    {
+      "jobId": "toss-5028079003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "데이터 정합성",
+        "테스트·CI",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-5571302003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "동시성·트래픽",
+        "운영·관측",
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-7733044003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-7696445003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-7719271003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "비동기·메시징",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽",
+        "데이터 정합성",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4168349003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4521687003",
+      "keywords": [
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "캐싱 전략",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "운영·관측",
+        "협업·기록",
+        "동시성·트래픽",
+        "데이터 정합성",
+        "DB 모델링",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "toss-4071145003",
+      "keywords": [
+        {
+          "keyword": "CI/CD·배포 자동화",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "운영·관측",
+        "협업·기록",
+        "데이터 정합성",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-5191524003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "운영·관측",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "toss-5147498003",
+      "keywords": [
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "비동기·메시징",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "동시성·트래픽",
+        "데이터 정합성",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4076140003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 리뷰",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "운영·관측",
+        "동시성·트래픽",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "toss-4076109003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-6027071003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "테스트·CI",
+        "협업·기록",
+        "운영·관측",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-4071141003",
+      "keywords": [
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4773428003",
+      "keywords": [
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "데이터 정합성",
+        "협업·기록",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "toss-4112875003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "운영·관측",
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "toss-4076145003",
+      "keywords": [
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "비동기·메시징",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측",
+        "데이터 정합성",
+        "협업·기록"
+      ]
+    },
+    {
+      "jobId": "toss-7816849003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "트랜잭션·정합성",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 품질·리팩토링",
+          "axis": "테스트·CI",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "협업·기록",
+        "테스트·CI",
+        "DB 모델링",
+        "운영·관측",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-7809363003",
+      "keywords": [
+        {
+          "keyword": "금융·결제 도메인",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "트랜잭션·정합성",
+          "axis": "데이터 정합성",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "데이터 정합성",
+        "운영·관측",
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-4700949003",
+      "keywords": [
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성능 최적화",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "운영·관측",
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "toss-7519850003",
+      "keywords": [
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Python",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "DB 모델링",
+        "동시성·트래픽",
+        "운영·관측",
+        "테스트·CI"
+      ]
+    },
+    {
+      "jobId": "daangn-7819937003",
+      "keywords": [
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "협업·기록",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "daangn-6640363003",
+      "keywords": [
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "코드 리뷰",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AWS/클라우드",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "협업·기록",
+        "동시성·트래픽",
+        "DB 모델링",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "daangn-6498758003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "캐싱 전략",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "daangn-7675338003",
+      "keywords": [
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "비동기·메시징",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "NoSQL(MongoDB 등)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "테스트·CI",
+        "동시성·트래픽",
+        "데이터 정합성",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "daangn-5296522003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "자동화·내부도구",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Node.js/TypeScript",
+          "axis": null,
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Python",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "NoSQL(MongoDB 등)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Frontend(React 등)",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "운영·관측",
+        "동시성·트래픽"
+      ]
+    },
+    {
+      "jobId": "daangn-7659289003",
+      "keywords": [
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "테스트·CI",
+        "협업·기록",
+        "데이터 정합성",
+        "동시성·트래픽",
+        "운영·관측"
+      ]
+    },
+    {
+      "jobId": "daangn-7762062003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "모니터링·관측성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "캐싱 전략",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "쿼리·인덱스 최적화",
+          "axis": "DB 모델링",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "동시성 제어",
+          "axis": "데이터 정합성",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Kotlin/Spring",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "Java",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "동시성·트래픽",
+        "운영·관측",
+        "테스트·CI",
+        "DB 모델링",
+        "데이터 정합성"
+      ]
+    },
+    {
+      "jobId": "daangn-5046759003",
+      "keywords": [
+        {
+          "keyword": "주도성·문제 해결",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities",
+            "qualifications",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "문서화·기록",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "AI/ML 활용",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "대용량 트래픽",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "코드 리뷰",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "보안·규제",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "Go",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "gRPC/API 설계",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "RDB(MySQL/PostgreSQL)",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Redis",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kafka/메시지브로커",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "Kubernetes/Docker",
+          "axis": null,
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "아키텍처 설계",
+          "axis": "테스트·CI",
+          "sections": [
+            "responsibilities",
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "장애 대응·안정성",
+          "axis": "운영·관측",
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "데이터 기반 개선",
+          "axis": "협업·기록",
+          "sections": [
+            "responsibilities"
+          ]
+        },
+        {
+          "keyword": "네트워크·저수준",
+          "axis": null,
+          "sections": [
+            "responsibilities",
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "성장·학습 태도",
+          "axis": null,
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "협업·커뮤니케이션",
+          "axis": "협업·기록",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "분산 시스템",
+          "axis": "동시성·트래픽",
+          "sections": [
+            "qualifications"
+          ]
+        },
+        {
+          "keyword": "개발 경력 요건",
+          "axis": null,
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "대규모 데이터 처리",
+          "axis": "DB 모델링",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "인프라 운영",
+          "axis": "운영·관측",
+          "sections": [
+            "preferred"
+          ]
+        },
+        {
+          "keyword": "테스트 작성",
+          "axis": "테스트·CI",
+          "sections": [
+            "preferred"
+          ]
+        }
+      ],
+      "axes": [
+        "협업·기록",
+        "동시성·트래픽",
+        "테스트·CI",
+        "운영·관측",
+        "DB 모델링"
+      ]
+    }
+  ]
+}
